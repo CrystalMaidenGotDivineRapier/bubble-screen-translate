@@ -39,15 +39,36 @@
 
 ## Guides & Documentation
 
+### Core Feature Guides
 - [Features & Real Android Demos](https://bubblescreentranslate.com/features/)
-- [Real-Time & Auto Screen Translation Guide](https://bubblescreentranslate.com/realtime-translator/)
-- [Raw Manga, Manhwa & Webtoon Guide](https://bubblescreentranslate.com/manga-translator/)
-- [Mobile Game Auto & Custom Mode Guide](https://bubblescreentranslate.com/game-translator/)
-- [Movie & Live Subtitle Mode Guide](https://bubblescreentranslate.com/subtitle-translator/)
-- [5x Photo Lens, Bilingual Browser & Chat Guide](https://bubblescreentranslate.com/lens-browser-translator/)
-- [Bubble Screen Translate vs. Google Circle to Search](https://bubblescreentranslate.com/circle-to-search-alternative/)
-- [Bubble Screen Translate vs. Gaminik & Alternatives](https://bubblescreentranslate.com/gaminik-alternative/)
+- [Live & Real-Time Screen Translation Guide](https://bubblescreentranslate.com/realtime-translator/)
+- [AI Manga & Manhwa Screen Translator Guide](https://bubblescreentranslate.com/manga-translator/)
+- [RPG & Japanese Mobile Game Auto Translator Guide](https://bubblescreentranslate.com/game-translator/)
+- [Movie & Live Video Subtitle Translator Guide](https://bubblescreentranslate.com/subtitle-translator/)
+- [Screenshot, Image Lens, WhatsApp Chat & Bilingual Browser Guide](https://bubblescreentranslate.com/lens-browser-translator/)
+
+### Competitor Comparisons
+- [Compare All Android Screen Translators & FAQ](https://bubblescreentranslate.com/compare/)
+- [Bubble Screen Translate vs. Google Circle to Search & Google Screen Translate](https://bubblescreentranslate.com/circle-to-search-alternative/)
+- [Bubble Screen Translate vs. U Dictionary (Magic Translate)](https://bubblescreentranslate.com/u-dictionary-alternative/)
+- [Bubble Screen Translate vs. Gaminik](https://bubblescreentranslate.com/gaminik-alternative/)
+- [Bubble Screen Translate vs. Tap Translate Screen (EZ Screen Translator)](https://bubblescreentranslate.com/tap-translate-screen-alternative/)
+- [Bubble Screen Translate vs. Hi Translate](https://bubblescreentranslate.com/hi-translate-alternative/)
+- [Bubble Screen Translate vs. Torii Image Translator](https://bubblescreentranslate.com/torii-image-translator-alternative/)
+- [Bubble Screen Translate vs. Ichigo Manga Translator](https://bubblescreentranslate.com/ichigo-manga-translator-alternative/)
+
+### Official Raw Manga & Manhwa Reading Guides
+- [Raw Manga & Manhwa Guides Hub](https://bubblescreentranslate.com/blog/)
+- [How to Read One Piece Raw Manga on Android](https://bubblescreentranslate.com/blog/read-one-piece-raw-android/)
+- [How to Read Kingdom Raw Manga on Android](https://bubblescreentranslate.com/blog/read-kingdom-raw-android/)
+- [How to Read Blue Lock Raw Manga on Android](https://bubblescreentranslate.com/blog/read-blue-lock-raw-android/)
+- [How to Read Solo Leveling: Ragnarok Raw Manhwa on Android](https://bubblescreentranslate.com/blog/read-solo-leveling-ragnarok-raw-android/)
+
+### Engineering, Directories & AI Documentation
+- [DEV.to Engineering Deep Dive: Hands-Free Real-Time Screen Translation & On-Device LiteRT Manga Detection](https://dev.to/yukinagato/how-we-built-hands-free-real-time-screen-translation-on-device-manga-detection-for-android-5b87)
+- [AlternativeTo Listing](https://alternativeto.net/software/bubble-screen-translate/about/)
 - [LLMs.txt Machine Summary](https://bubblescreentranslate.com/llms.txt)
+- [LLMs-full.txt Complete Documentation](https://bubblescreentranslate.com/llms-full.txt)
 
 ## Pricing Summary
 
